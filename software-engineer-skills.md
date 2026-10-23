@@ -24,6 +24,7 @@
 - Data structures - arrays, lists, stacks, queues, trees
 - Algorithms - sorting, searching, complexity basics (Big-O intuition)
 - SOLID - how to avoid strong coupling in code
+- Design patterns - basics (Command, Observer, Facade, Strategy, Factories, Singleton)
 
 ## Software Testing
 - Writing unit tests (GTEST)
@@ -35,6 +36,7 @@
 - Templates and generic programming
   - function templates
   - class templates
+  - explicit instantiation for templates
 - Type deduction and type traits
   - type deduction in template functions
   - Class Template Argument Deduction (CTAD) + deduction guides
@@ -62,7 +64,8 @@
 - Working with sanitizers
 
 ## Software Engineering Skills
-- Basic knowledge of design patterns
+- Knowledge of design patterns - Decorator, Composite, Proxy, Prototype, Abstract Factory
+- Refactoring techniques
 - UML
   - class diagrams
   - state machine diagrams
@@ -123,7 +126,8 @@
 - Encapsulation vs performance tradeoffs
 
 ### Design Patterns
-- Knowledge and practical use of senior-level design patterns
+- Knowledge and practical use of senior-level design patterns - Builder, Bridge, Chain of Responsibility, Template Method, Visitor, Message-Passing
+- Refactoring techniques using Design Patterns
 
 ### Architecture & System Design
 - Designing scalable and maintainable systems
